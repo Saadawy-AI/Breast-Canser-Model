@@ -128,3 +128,5 @@ Run the notebook cells in order to reproduce the data exploration, preprocessing
 ---
 
 <p align="center"><sub>Built as a machine-learning learning project · Results should be interpreted in the context of the dataset and its limitations.</sub></p>
+
+<!-- Profile repository ordering refresh: position 10 of 14 -->
